@@ -2,7 +2,7 @@
 
 Computer Engineering undergraduate at **Universitas Indonesia (DTE FTUI)** building **Python LLM/RAG chatbots**, **TypeScript/FastAPI backend systems**, and **AI-in-the-loop web applications** taken end-to-end into production.
 
-[Portfolio (`tebe.dev`)](https://tebe.dev) · [LinkedIn](https://www.linkedin.com/in/tubagusdafa) · [Email](mailto:tubagus.dafa@ui.ac.id) · [Live Production App (`sigap.help`)](https://sigap.help)
+[Portfolio (`tubagus.id`)](https://tubagus.id) · [LinkedIn](https://www.linkedin.com/in/tubagusdafa) · [Email](mailto:tubagus.dafa@ui.ac.id) · [Live Production App (`sigap.help`)](https://sigap.help)
 
 ---
 
@@ -56,7 +56,7 @@ Full-stack Next.js/TypeScript equity portfolio tracker backed by Neon PostgreSQL
 | **AegisFlight** | Batch Analytics, MLlib & Benchmark Lead | Python, Apache Kafka, Spark SQL/MLlib, HDFS, HBase, Streamlit, PyDeck | [`mrshlaf/aegisflight`](https://github.com/mrshlaf/aegisflight) |
 | **PT. Idzhar Dwi Karya** | Frontend Web Developer (Team of 2) | Next.js, React, TypeScript, Tailwind CSS (production B2B site) | [idkintegrator.co.id](https://www.idkintegrator.co.id) |
 | **CoolMesh RTOS** | Network Integration & Acceptance | Dual ESP32 FreeRTOS, `painlessMesh`, BLE, HTTPS Flask Dashboard | [`Ferdyano01/IOT15-CoolMesh`](https://github.com/Ferdyano01/IOT15-CoolMesh) |
-| **Personal Portfolio (`tebe.dev`)** | Solo Developer | Next.js 16, Prisma 7, Neon PostgreSQL, NextAuth, Vercel Blob | [`tubagusdafa/portfolio`](https://github.com/tubagusdafa/portfolio) · [tebe.dev](https://tebe.dev) |
+| **Portfolio CMS (`tebe.dev`)** | Solo Developer | Next.js 16, Prisma 7, Neon PostgreSQL, NextAuth, Vercel Blob | [`tubagusdafa/portfolio`](https://github.com/tubagusdafa/portfolio) · [tebe.dev](https://tebe.dev) |
 
 ---
 
