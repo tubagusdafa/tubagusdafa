@@ -2,7 +2,7 @@
 
 Computer Engineering undergraduate at **Universitas Indonesia (DTE FTUI)** building **Python LLM/RAG chatbots**, **TypeScript/FastAPI backend systems**, and **AI-in-the-loop web applications** taken end-to-end into production.
 
-[Portfolio (`tubagus.id`)](https://tubagus.id) · [LinkedIn](https://www.linkedin.com/in/tubagusdafa) · [Email](mailto:tubagus.dafa@ui.ac.id) · [Live Production App (`sigap.help`)](https://sigap.help)
+[Portfolio (`tubagus.id`)](https://tubagus.id) · [LinkedIn](https://www.linkedin.com/in/tubagusdafa) · [Email](mailto:dafizzafr@gmail.com) · [Live Production App (`sigap.help`)](https://sigap.help)
 
 ---
 
